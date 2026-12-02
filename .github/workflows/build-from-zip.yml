@@ -13,7 +13,7 @@ jobs:
 
       - name: Extract Fundi project
         run: |
-          unzip -o "Fundi_Android_Project_Ready(2).zip" -d .
+          unzip -o "Fundi_Android_READY_upload_v2.zip" -d .
 
       - name: Set up Java
         uses: actions/setup-java@v4
